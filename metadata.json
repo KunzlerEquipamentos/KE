@@ -1,0 +1,8 @@
+{
+  "name": "Kunzler Equipamentos - Avaliação",
+  "description": "Sistema profissional de avaliação técnica e precificação de máquinas pesadas.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
